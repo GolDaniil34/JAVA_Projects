@@ -1,7 +1,7 @@
 target/
+!.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
-!.mvn/wrapper/maven-wrapper.jar
 .kotlin
 
 ### IntelliJ IDEA ###
@@ -37,12 +37,11 @@ build/
 
 ### Mac OS ###
 .DS_Store
-||||||| empty tree
-=======
+
 target/
-!.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
+!.mvn/wrapper/maven-wrapper.jar
 .kotlin
 
 ### IntelliJ IDEA ###
