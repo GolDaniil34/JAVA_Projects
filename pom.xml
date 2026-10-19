@@ -10,6 +10,7 @@
     <modules>
         <module>ATM</module>
         <module>Arena_of_Heroes</module>
+        <module>Generics</module>
     </modules>
     <version>1.0-SNAPSHOT</version>
 
