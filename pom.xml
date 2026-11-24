@@ -13,6 +13,7 @@
         <module>Generics</module>
         <module>Java_Collections</module>
         <module>Java_Reflection</module>
+        <module>Java_Time_API</module>
     </modules>
     <version>1.0-SNAPSHOT</version>
 
